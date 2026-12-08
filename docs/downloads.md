@@ -1,4 +1,4 @@
-# KiwiPi 4 downloads
+# KiwiPi 5 Lite downloads
 
 [Product page](https://kiwipi.com/product/kiwipi-4/) · [Official documentation center](https://kiwipi.com/document-center/)
 
@@ -14,7 +14,7 @@ Check image compatibility, storage target and installation instructions before f
 
 ## DeepX-M1M resources
 
-The official catalog also lists these resources for the DeepX-M1M module used with KiwiPi 4:
+The official catalog also lists these resources for the DeepX-M1M module used with KiwiPi 5 Lite:
 
 | Resource | Download |
 | --- | --- |
@@ -35,7 +35,7 @@ These entries refer to the expansion module and do not change the onboard RK3576
 
 ## Datasheets
 
-- [KiwiPi 4 product document](https://kiwipi.com/wp-content/uploads/2026/08/Kiwipi-4.pdf)
+- [KiwiPi 5 Lite product document](https://kiwipi.com/wp-content/uploads/2026/08/Kiwipi-4.pdf)
 - [Rockchip RK3576 datasheet V1.5](https://kiwipi.com/wp-content/uploads/2026/08/Rockchip-RK3576-Datasheet-V1.5-20241216-1.pdf)
 
 Links come from the [official documentation center](https://kiwipi.com/document-center/). Consult that catalog for updates.
