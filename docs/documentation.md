@@ -1,6 +1,6 @@
 # Documentation guide
 
-[KiwiPi 4 product page](https://kiwipi.com/product/kiwipi-4/) · [Official resources](https://kiwipi.com/document-center/?dc_tab=10210.1)
+[KiwiPi 5 Lite product page](https://kiwipi.com/product/kiwipi-4/) · [Official resources](https://kiwipi.com/document-center/?dc_tab=10210.1)
 
 ## Hardware and first setup
 
