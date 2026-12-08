@@ -1,10 +1,12 @@
-# KiwiPi 4
+# KiwiPi 5 Lite
 
-Official documentation, downloads and developer resources for KiwiPi 4, a Rockchip RK3576 single-board computer.
+Previously sold as **KiwiPi 4**. The RK3576 board is unchanged; existing manuals and download folders may still use the former name.
+
+Official documentation, downloads and developer resources for KiwiPi 5 Lite, a Rockchip RK3576 single-board computer.
 
 [KiwiPi website](https://kiwipi.com/) · [Product page](https://kiwipi.com/product/kiwipi-4/) · [Documentation center](https://kiwipi.com/document-center/?dc_tab=10210.1) · [Contact KiwiPi](https://kiwipi.com/contact-us/)
 
-<a href="https://kiwipi.com/product/kiwipi-4/"><img src="assets/kiwipi-4-board.svg" alt="KiwiPi 4 board" width="480"></a>
+<a href="https://kiwipi.com/product/kiwipi-4/"><img src="assets/kiwipi-4-board.svg" alt="KiwiPi 5 Lite board" width="480"></a>
 
 ## Technical configuration
 
@@ -31,9 +33,9 @@ Specifications are listed on the [official product page](https://kiwipi.com/prod
 
 ## Board layout
 
-[![KiwiPi 4 ports and expansion interfaces](https://kiwipi.com/wp-content/uploads/2026/08/kiwipi-4-rk3576-ports-interface.webp)](https://kiwipi.com/product/kiwipi-4/)
+[![KiwiPi 5 Lite ports and expansion interfaces](https://kiwipi.com/wp-content/uploads/2026/08/kiwipi-4-rk3576-ports-interface.webp)](https://kiwipi.com/product/kiwipi-4/)
 
-Images: [official KiwiPi 4 product page](https://kiwipi.com/product/kiwipi-4/).
+Images: [official KiwiPi 5 Lite product page](https://kiwipi.com/product/kiwipi-4/).
 
 ## Start here
 
